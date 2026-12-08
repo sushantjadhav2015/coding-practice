@@ -53,13 +53,13 @@
 // evenAndOddNum();
 
 // 5) Find the length of each word
-function findLength() {
-  const arr = ["apple", "banana", "cherry", "date"];
-  const countObj = {};
-  for (const word of arr) {
-    countObj[word] = word.length;
-  }
-  return countObj;
-}
+// function findLength() {
+//   const arr = ["apple", "banana", "cherry", "date"];
+//   const countObj = {};
+//   for (const word of arr) {
+//     countObj[word] = word.length;
+//   }
+//   return countObj;
+// }
 
-console.log("counted -", findLength());
+// console.log("counted -", findLength());
