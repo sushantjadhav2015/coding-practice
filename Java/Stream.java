@@ -56,7 +56,7 @@ public class Stream {
         // System.out.println(nameLengths);
 
         // 7) Sort numbers in reverse order and print them
-        List<Integer> numbers = Arrays.asList(0, 1, 3, 7, 5, 2, 1, 6, 2, 4);
-        numbers.stream().sorted(Comparator.reverseOrder()).forEach(System.out::println);
+        // List<Integer> numbers = Arrays.asList(0, 1, 3, 7, 5, 2, 1, 6, 2, 4);
+        // numbers.stream().sorted(Comparator.reverseOrder()).forEach(System.out::println);
     }
 }
